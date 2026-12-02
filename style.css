@@ -1,0 +1,160 @@
+.categorias-dhouse {
+  background: #071b38;
+  color: #fff;
+  padding: 90px 6%;
+}
+
+.categorias-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.categorias-titulo {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.categorias-titulo span,
+.linha-produtos > span {
+  color: #d5b477;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.categorias-titulo h2 {
+  font-size: clamp(28px, 4vw, 45px);
+  margin: 15px 0;
+  font-weight: 500;
+}
+
+.categorias-titulo p {
+  color: #c5ceda;
+}
+
+.categorias-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.categoria-card {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.categoria-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.categoria-card:hover img {
+  transform: scale(1.07);
+}
+
+.categoria-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    transparent 15%,
+    rgba(3, 15, 32, .9) 100%
+  );
+}
+
+.categoria-overlay span {
+  color: #e1c38e;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.categoria-overlay h3 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.categoria-overlay p {
+  max-width: 350px;
+  line-height: 1.7;
+}
+
+.categoria-overlay strong {
+  color: #e1c38e;
+  margin-top: 15px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.linha-produtos {
+  padding: 80px 6%;
+  text-align: center;
+  background: #f7f5f0;
+  color: #102744;
+}
+
+.linha-produtos h2 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.produtos-lista {
+  max-width: 950px;
+  margin: 35px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.produtos-lista div {
+  border: 1px solid #d5c39e;
+  padding: 16px 22px;
+  background: white;
+}
+
+.planejados {
+  background: #071b38;
+  color: white;
+}
+
+.planejados p {
+  color: #d0d5dd;
+}
+
+.planejados .produtos-lista div {
+  background: #102744;
+  color: white;
+}
+
+.orcamento-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 17px 30px;
+  background: #c5a36b;
+  color: #071b38;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+  .categorias-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .categoria-card {
+    height: 400px;
+  }
+
+  .categoria-overlay h3 {
+    font-size: 30px;
+  }
+}
